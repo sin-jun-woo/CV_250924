@@ -1,0 +1,33 @@
+<!-- HTML5 문서 유형임을 선언합니다. -->
+<!DOCTYPE html>
+<!-- <html>은 HTML 문서의 최상위 요소입니다. 콘텐츠가 한국어이므로 lang="ko"로 변경했습니다. -->
+<html lang="ko">
+  <head>
+    <!-- 문자 인코딩을 UTF-8로 설정하여 한글 등 다국어 문자가 깨지지 않도록 합니다. -->
+    <meta charset="UTF-8" />
+    <!-- 뷰포트 설정을 통해 모바일 기기 등 다양한 화면 크기에서 페이지가 적절하게 보이도록 합니다. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- 브라우저 탭에 표시될 문서의 제목을 설정합니다. -->
+    <title>웨이팅 관리 시스템</title>
+    <!-- normalize.css를 CDN을 통해 연결하여 브라우저마다 다른 기본 스타일을 초기화하고 일관성을 유지합니다. -->
+    <link
+      rel="stylesheet"
+      href="https://storage.googleapis.com/codingvalley/src/WPH_D5-2_normalize.css"
+    />
+    <!-- 이 페이지에 적용할 사용자 정의 스타일시트(style2.css)를 연결합니다. -->
+    <link rel="stylesheet" href="./style2.css" />
+  </head>
+  <!-- <body> 태그는 웹페이지에 실제로 표시되는 모든 콘텐츠를 담는 부분입니다. -->
+  <body>
+    <!-- <h1>은 페이지의 가장 중요한 제목을 나타냅니다. -->
+    <h1>웨이팅 관리 시스템</h1>
+    <!-- id="addItemButton"은 JavaScript에서 이 버튼을 선택하기 위한 고유 식별자입니다. -->
+    <button id="addItemButton">손님이 오셨어요</button>
+    <!-- <ul>은 정렬되지 않은 목록입니다. id="itemList"는 JavaScript에서 이 목록을 선택하여 새로운 항목(li)을 추가하기 위한 식별자입니다. -->
+    <ul id="itemList"></ul>
+
+    <!-- 외부 JavaScript 파일(app2.js)을 연결합니다. -->
+    <!-- body 태그가 닫히기 직전에 script를 위치시키면, HTML 요소들이 모두 로드된 후에 스크립트가 실행되어 안정적으로 DOM 요소를 조작할 수 있습니다. -->
+    <script src="./app2.js"></script>
+  </body>
+</html>

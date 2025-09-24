@@ -1,0 +1,79 @@
+/* /Users/shin-junwoo/코딩밸리/CV_250924/JS6_C6/style.css */
+
+/* body 태그에 적용될 스타일입니다. 페이지 전체의 레이아웃과 배경을 설정합니다. */
+body {
+  /* Flexbox를 사용하여 자식 요소들을 세로로 배치하고, 수평/수직 중앙 정렬합니다. */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  /* 너비를 100%로, 높이는 콘텐츠에 맞게 조절합니다. */
+  width: 100%;
+  height: fit-content;
+  /* 위 2.5%, 좌우 5%, 아래 7.5%의 안쪽 여백을 설정합니다. */
+  padding: 2.5% 5% 7.5%;
+  /* 그라데이션을 지원하지 않는 브라우저를 위한 단색 배경입니다. */
+  background: #412409;
+  /* 갈색 계열의 선형 그라데이션 배경을 적용합니다. */
+  background: linear-gradient(
+    0deg,
+    rgba(65, 36, 9, 1) 37%,
+    rgba(78, 46, 16, 1) 70%,
+    rgba(98, 59, 23, 1) 85%,
+    rgba(65, 36, 9, 1) 100%
+  );
+  /* 배경 이미지가 반복되지 않도록 설정합니다. */
+  background-repeat: no-repeat;
+}
+
+/* h1 태그(페이지 제목)에 적용될 스타일입니다. */
+h1 {
+  width: 100%;
+  /* 위 2.5%, 좌우 7.5%의 안쪽 여백을 설정합니다. */
+  padding: 2.5% 7.5%;
+  /* 글자색을 밀 색(wheat)으로 설정합니다. */
+  color: wheat;
+  background-color: #94290f;
+  font-size: 24px;
+  text-align: center;
+  /* 4px 두께의 이중선 테두리를 설정합니다. 색상은 color 속성(wheat)을 상속받습니다. */
+  border: 4px double;
+}
+
+/* h1 요소의 내용 앞에 가상 요소를 추가하여 장식합니다. */
+h1::before {
+  content: "·"; /* 가운데 점(·) 문자를 내용으로 추가합니다. */
+  margin-right: 2.5%; /* 오른쪽 바깥 여백을 줍니다. */
+}
+
+/* h1 요소의 내용 뒤에 가상 요소를 추가하여 장식합니다. */
+h1::after {
+  content: "·"; /* 가운데 점(·) 문자를 내용으로 추가합니다. */
+  margin-left: 2.5%; /* 왼쪽 바깥 여백을 줍니다. */
+}
+
+/* ul 태그(리스트 컨테이너)에 적용될 스타일입니다. */
+ul {
+  /* Flexbox를 사용하여 자식 요소(li)들을 세로로 배치하고 중앙 정렬합니다. */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* 너비는 콘텐츠에 맞추되, 최소 너비를 부모 요소의 40%로 설정합니다. */
+  width: fit-content;
+  min-width: 40%;
+  /* 기본 바깥 여백을 제거하고, 안쪽 여백을 설정합니다. */
+  margin: 0;
+  padding: 5% 10%;
+  background: #faeccc;
+  /* 줄 간격을 기본값의 2배로 설정합니다. */
+  line-height: 2;
+  /* 4px 두께의 붉은색 계열 이중선 테두리를 설정합니다. */
+  border: 4px double #b52b09;
+}
+
+/* li 태그(리스트 아이템)에 적용될 스타일입니다. */
+li {
+  list-style: none; /* 리스트의 기본 마커(점)를 제거합니다. */
+  width: fit-content; /* 너비를 콘텐츠에 맞게 조절합니다. */
+  font-weight: bold; /* 글자를 굵게 만듭니다. */
+}
